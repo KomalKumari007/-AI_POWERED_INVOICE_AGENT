@@ -25,3 +25,8 @@ This platform addresses these issues by combining a robust front-end workstation
 * **PyPDF:** Used as a lightweight, reliable extraction tool to cleanly scrape unstructured textual data blocks directly from PDF invoice uploads.
 * **Python-Dotenv:** Integrated to securely isolate and handle private environment credentials, keeping enterprise security standards intact by separating code from API validation keys.
 LIVE LINK 🔗: https://ai-invoiceagent.streamlit.app/
+
+-----------------🔴🔴🔴🔴🔴🔴🔴-----------------
+
+> **Note:** This is a personal portfolio project built for demonstration and testing purposes only. Please do not upload real, sensitive, or private invoices/financial data—use sample or dummy PDFs to test the workflow.
+> 
