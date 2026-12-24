@@ -24,3 +24,4 @@ This platform addresses these issues by combining a robust front-end workstation
 * **Streamlit:** Selected to build a highly responsive, clean corporate dashboard, enabling seamless drag-and-drop file operations and real-time query inputs.
 * **PyPDF:** Used as a lightweight, reliable extraction tool to cleanly scrape unstructured textual data blocks directly from PDF invoice uploads.
 * **Python-Dotenv:** Integrated to securely isolate and handle private environment credentials, keeping enterprise security standards intact by separating code from API validation keys.
+LIVE LINK 🔗: https://ai-invoiceagent.streamlit.app/
